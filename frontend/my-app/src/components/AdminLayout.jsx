@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import {
   Shield, LayoutDashboard, Users, AlertTriangle, Settings,
-  LogOut, Menu, X, Bell, ChevronLeft, ChevronRight, FileText
+  LogOut, Menu, X, Bell, ChevronLeft, ChevronRight, FileText, BrainCircuit
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 
@@ -10,6 +10,7 @@ const sidebarLinks = [
   { to: '/admin/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { to: '/admin/clients', label: 'Clients', icon: Users },
   { to: '/admin/documents', label: 'Documents', icon: FileText },
+  { to: '/advisor/ai-insights', label: 'AI Insights', icon: BrainCircuit },
   { to: '/admin/alerts', label: 'Security Alerts', icon: AlertTriangle, badge: 3 },
   { to: '/admin/settings', label: 'Settings', icon: Settings },
 ];

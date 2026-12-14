@@ -16,6 +16,7 @@ import AdminDashboard from './pages/admin/Dashboard';
 import AdminClients from './pages/admin/Clients';
 import AdminClientDetail from './pages/admin/ClientDetail';
 import AdminDocuments from './pages/admin/Documents';
+import AdvisorAIInsights from './pages/admin/AdvisorAIInsights';
 import AdminAlerts from './pages/admin/Alerts';
 import AdminSettings from './pages/admin/Settings';
 
@@ -40,6 +41,8 @@ export default function App() {
           <Route path="/admin/clients"       element={<ProtectedRoute requiredRole="admin"><AdminClients /></ProtectedRoute>} />
           <Route path="/admin/clients/:id"   element={<ProtectedRoute requiredRole="admin"><AdminClientDetail /></ProtectedRoute>} />
           <Route path="/admin/documents"     element={<ProtectedRoute requiredRole="admin"><AdminDocuments /></ProtectedRoute>} />
+          <Route path="/advisor/ai-insights" element={<ProtectedRoute requiredRole="admin"><AdvisorAIInsights /></ProtectedRoute>} />
+          <Route path="/admin/ai-insights"   element={<ProtectedRoute requiredRole="admin"><AdvisorAIInsights /></ProtectedRoute>} />
           <Route path="/admin/alerts"        element={<ProtectedRoute requiredRole="admin"><AdminAlerts /></ProtectedRoute>} />
           <Route path="/admin/settings"      element={<ProtectedRoute requiredRole="admin"><AdminSettings /></ProtectedRoute>} />
 

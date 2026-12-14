@@ -22,6 +22,7 @@ import authRoutes from './routes/auth.js';
 import documentRoutes from './routes/document.js';
 import dashboardRoutes from './routes/dashboard.js';
 import advisorRoutes from './routes/advisors.js';
+import advisorPortalRoutes from './routes/advisor.js';
 import adminRoutes from './routes/admin.js';
 import { seedDummyAccounts } from './scripts/seed.js';
 import { initKeyService } from './services/keyService.js';
@@ -58,6 +59,7 @@ app.use('/api/auth', authRoutes);
 app.use('/api/documents', documentRoutes);
 app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/advisors', advisorRoutes);
+app.use('/api/advisor', advisorPortalRoutes);
 app.use('/api/admin', adminRoutes);
 app.get('/api/health', (_req, res) => res.json({ status: 'ok' }));
 
